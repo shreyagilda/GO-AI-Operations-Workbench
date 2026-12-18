@@ -1,0 +1,5 @@
+record_id,text,reference_sentiment
+S001,The delivery was quick and the package arrived safely,positive
+S002,The item arrived damaged and support did not respond,negative
+S003,Good value and easy to use,positive
+S004,The instructions were confusing and incomplete,negative
