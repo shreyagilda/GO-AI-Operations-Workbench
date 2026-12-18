@@ -4,3 +4,7 @@ plotly>=5.18,<7
 openpyxl>=3.1,<4
 Pillow>=10,<13
 pytest>=8,<9
+ultralytics>=8.2,<9
+openai-whisper>=20231117
+transformers>=4.40,<5
+opencv-python-headless>=4.9,<5
