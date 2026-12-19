@@ -116,6 +116,31 @@ With the virtual environment activated:
 ```bash
 pytest -q
 ```
+---
+
+## Application Screenshots
+
+Explore the main modules of the GO-AI Operations Workbench.
+
+### 1. Application Dashboard
+Overview of the AI data operations platform.
+
+![Application Dashboard](screenshots/Screenshot.png)
+
+### 2. Image AI – Object Detection
+YOLOv8-powered object detection and visual annotation.
+
+![Image Detection](screenshots/images.png)
+
+### 3. Audio AI – Transcription
+Speech-to-text processing using OpenAI Whisper.
+
+![Audio Transcription](screenshots/audios.png)
+
+### 4. Quality Control
+Annotation validation and quality review workflow.
+
+![Quality Control](screenshots/qualitycontrol.png)
 
 ## Model behavior and limitations
 
@@ -129,6 +154,7 @@ pytest -q
 - No model output is ground truth. Human verification remains necessary.
 
 ## Data handling
+
 
 The SQLite database is stored at `data/goai.sqlite3`. Set `GOAI_DB_PATH` to use a different location. Uploaded media is processed from temporary files and is not retained by the app; derived JSON outputs, labels and audit records are stored in SQLite. Protect and back up the database, and avoid entering secrets or unnecessary personal information.
 
