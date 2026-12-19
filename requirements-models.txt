@@ -1,5 +1,4 @@
 # Install after requirements.txt. For CPU-only PyTorch, install torch/torchvision
-# using the official CPU wheel index first (see README).
 ultralytics>=8.2,<9
 openai-whisper>=20231117
 transformers>=4.40,<5
