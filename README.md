@@ -118,29 +118,6 @@ pytest -q
 ```
 ---
 
-## Application Screenshots
-
-Explore the main modules of the GO-AI Operations Workbench.
-
-### 1. Application Dashboard
-Overview of the AI data operations platform.
-
-![Application Dashboard](screenshots/Screenshot.png)
-
-### 2. Image AI – Object Detection
-YOLOv8-powered object detection and visual annotation.
-
-![Image Detection](screenshots/images.png)
-
-### 3. Audio AI – Transcription
-Speech-to-text processing using OpenAI Whisper.
-
-![Audio Transcription](screenshots/audios.png)
-
-### 4. Quality Control
-Annotation validation and quality review workflow.
-
-![Quality Control](screenshots/qualitycontrol.png)
 
 ## Model behavior and limitations
 
