@@ -144,16 +144,4 @@ The SQLite database is stored at `data/goai.sqlite3`. Set `GOAI_DB_PATH` to use 
 - `tests/` — automated tests
 - `requirements*.txt` — application and model dependencies
 
-## Job-skill mapping
-
-See [JD-to-feature skill mapping](docs/JD_SKILL_MAPPING.md) for a demonstration guide. It describes project evidence, not proof of employment experience or production-scale results.
-
-## Suggested demo walkthrough
-
-1. Run one image, audio, video and text example.
-2. Show the original model output, then explain a human correction.
-3. Run QC and show how a missing or invalid required field is handled.
-4. Demonstrate a peer-review decision and, where relevant, adjudication rationale.
-5. Export records and explain what the audit trail preserves.
-
 **Built as a hands-on portfolio project to explore reliable, human-reviewed multimodal data operations.**
