@@ -92,22 +92,22 @@ The following screenshots demonstrate the core functionality of the GO-AI Operat
 ### 1. Application Dashboard
 Overview of the AI data operations platform.
 
-![Application Dashboard](goai/screenshots/screenshot.png)
+![Application Dashboard](screenshots/Screenshot.png)
 
 ### 2. Image AI – Object Detection
 AI-assisted image analysis and object detection.
 
-![Image Detection](goai/screenshots/images.png)
+![Image Detection](screenshots/images.png)
 
 ### 3. Audio AI – Transcription
 Speech-to-text processing using Whisper.
 
-![Audio Transcription](goai/screenshots/audios.png)
+![Audio Transcription](screenshots/audios.png)
 
 ### 4. Quality Control
 Annotation validation and quality review workflow.
 
-![Quality Control](goai/screenshots/qualitycontrol.png)
+![Quality Control](screenshots/qualitycontrol.png)
 
 ## Run tests
 
